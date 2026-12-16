@@ -1,21 +1,21 @@
 <h1 align="center">Hi, I am Cameron Scarpati 👋</h1>
 
 <p align="center">
-  <b>MSCF @ Carnegie Mellon · Ex-Morgan Stanley Equity Algorithms · Seeking Summer 2027 Quant Internships</b>
+  <b>MSCF @ Carnegie Mellon · Ex-Morgan Stanley Equity Algorithms</b>
 </p>
 
 ## About Me
 
 I am a computer scientist and mathematician who comes at quantitative finance from the engineering side. In the summer of 2025 I worked on the Morgan Stanley team that owns an ultra-low-latency execution system, and that work is a large part of why I am moving toward research and why I came to Carnegie Mellon. My strength is fast, well-tested C++ and performance optimization, and I learn the finance by building. I am now a Master of Science in Computational Finance (MSCF) student at Carnegie Mellon, where the program is filling in the finance for me, from stochastic calculus to fixed income.
 
-I graduated from Vanderbilt University summa cum laude with a 4.0, majoring in Computer Science and Mathematics, and my undergraduate research earned a national Honorable Mention for the Computing Research Association Outstanding Undergraduate Researcher Award. I am looking for a Summer 2027 internship in quant research, systematic trading, or quant development.
+I graduated from Vanderbilt University summa cum laude with a 4.0, majoring in Computer Science and Mathematics, and my undergraduate research earned a national Honorable Mention for the Computing Research Association Outstanding Undergraduate Researcher Award. My interests run from quant research to systematic trading and quant development.
 
 ### 📌 Quick Facts
 
 - 🎓 **MSCF** at **Carnegie Mellon University**, Tepper School of Business (Pittsburgh, PA); expected Dec 2027
 - 🎓 **Vanderbilt University**, B.A. in Computer Science and Mathematics, minor in Data Science, summa cum laude, 4.0 GPA, class rank 1 of 951 in the College of Arts and Science (May 2026)
 - 💼 Ex-**Morgan Stanley** Technology Summer Analyst, Equity Algorithms (Speedway Team)
-- 🔬 Undergraduate researcher in computing-education analytics
+- 🔬 Researcher in computing-education analytics at Vanderbilt University
 - 📍 Pittsburgh, PA
 - 📬 [cameronscarp@gmail.com](mailto:cameronscarp@gmail.com)
 - 🔗 [linkedin.com/in/cameron-scarpati](https://linkedin.com/in/cameron-scarpati)
